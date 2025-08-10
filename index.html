@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 러닝 기록</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏃‍♂️ 나의 러닝 기록</h1>
+        </header>
+        <main>
+            <form id="run-form">
+                <h2>새로운 기록 추가</h2>
+                <div class="form-group">
+                    <label for="date">날짜</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="distance">거리 (km)</label>
+                    <input type="number" id="distance" step="0.01" placeholder="예: 5.3" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">시간 (분)</label>
+                    <input type="number" id="time" placeholder="예: 30" required>
+                </div>
+                <div class="form-group">
+                    <label for="notes">메모</label>
+                    <textarea id="notes" rows="3" placeholder="오늘의 컨디션, 느낀 점 등을 기록하세요."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">기록 추가하기</button>
+            </form>
+            
+            <section class="run-list-section">
+                <h2>전체 기록</h2>
+                <div class="search-box">
+                     <button id="delete-all-btn" class="delete-all-btn">전체 기록 삭제</button>
+                </div>
+                <ul id="run-list">
+                    </ul>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 My Running Log. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
